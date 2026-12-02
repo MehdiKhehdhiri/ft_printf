@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_printf.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: mkhedhir <marvin@42.fr>                    +#+  +:+       +#+        */
+/*   By: mehkhedh <mehkhedh@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2021/12/13 15:24:57 by mkhedhir          #+#    #+#             */
-/*   Updated: 2021/12/17 16:07:00 by mkhedhir         ###   ########.fr       */
+/*   Created: 2026/12/02 19:18:23 by mehkhedh          #+#    #+#             */
+/*   Updated: 2026/12/02 19:18:24 by mehkhedh         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,14 +23,14 @@ void	normies(const char *s, va_list vars, int *i, int *len)
 	if (s[*i + 1] == 'p')
 		*len += ft_pointer(va_arg(vars, unsigned long long));
 	if (s[*i + 1] == 'd' || s[*i + 1] == 'i')
-	{	
+	{
 		ft_integer(va_arg(vars, int), &l);
 		*len += l;
 	}
 	if (s[*i + 1] == 'u')
 		*len += ft_unsigned(va_arg(vars, unsigned int));
 	if (s[*i + 1] == 'x' || s[*i + 1] == 'X')
-	{	
+	{
 		ft_hex(va_arg(vars, int), s[*i + 1], &l);
 		*len += l;
 	}
@@ -50,6 +50,8 @@ int	ft_printf(char const *s, ...)
 	va_start(vars, s);
 	i = 0;
 	len = 0;
+	if (!s)
+		return (-1);
 	while (s[i])
 	{
 		if (s[i] == '%')

@@ -1,14 +1,15 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   ft_pointer_int_len.c                               :+:      :+:    :+:   */
+/*   ft_pointer_intlen.c                                :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: mkhedhir <marvin@42.fr>                    +#+  +:+       +#+        */
+/*   By: mehkhedh <mehkhedh@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2021/12/16 21:42:14 by mkhedhir          #+#    #+#             */
-/*   Updated: 2021/12/17 16:07:38 by mkhedhir         ###   ########.fr       */
+/*   Created: 2026/12/02 19:22:38 by mehkhedh          #+#    #+#             */
+/*   Updated: 2026/12/02 19:22:40 by mehkhedh         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
 #include "ft_printf.h"
 
 unsigned int	ft_pointer_intlen(unsigned long long n)

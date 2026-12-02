@@ -3,12 +3,13 @@
 /*                                                        :::      ::::::::   */
 /*   ft_printf.h                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: mkhedhir <marvin@42.fr>                    +#+  +:+       +#+        */
+/*   By: mehkhedh <mehkhedh@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2021/12/15 18:31:04 by mkhedhir          #+#    #+#             */
-/*   Updated: 2021/12/17 13:13:16 by mkhedhir         ###   ########.fr       */
+/*   Created: 2026/12/02 19:18:35 by mehkhedh          #+#    #+#             */
+/*   Updated: 2026/12/02 19:18:36 by mehkhedh         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
 
 #ifndef FT_PRINTF_H
 # define FT_PRINTF_H

@@ -3,12 +3,13 @@
 /*                                                        :::      ::::::::   */
 /*   ft_unsigned.c                                      :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: mkhedhir <marvin@42.fr>                    +#+  +:+       +#+        */
+/*   By: mehkhedh <mehkhedh@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2021/12/15 18:45:02 by mkhedhir          #+#    #+#             */
-/*   Updated: 2021/12/16 18:04:24 by mkhedhir         ###   ########.fr       */
+/*   Created: 2026/12/02 19:19:29 by mehkhedh          #+#    #+#             */
+/*   Updated: 2026/12/02 19:19:40 by mehkhedh         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
 #include "ft_printf.h"
 
 int	ft_unsigned(unsigned int n)

@@ -3,12 +3,13 @@
 /*                                                        :::      ::::::::   */
 /*   ft_pointer.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: mkhedhir <marvin@42.fr>                    +#+  +:+       +#+        */
+/*   By: mehkhedh <mehkhedh@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2021/12/15 18:29:59 by mkhedhir          #+#    #+#             */
-/*   Updated: 2021/12/17 16:06:26 by mkhedhir         ###   ########.fr       */
+/*   Created: 2026/12/02 19:16:41 by mehkhedh          #+#    #+#             */
+/*   Updated: 2026/12/02 19:16:44 by mehkhedh         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
 #include "ft_printf.h"
 
 int	ft_pointer(unsigned long long ptr)
@@ -16,6 +17,11 @@ int	ft_pointer(unsigned long long ptr)
 	int	l;
 
 	l = 0;
+	if (!ptr)
+	{
+		ft_putstr("(nil)");
+		return (5);
+	}
 	ft_putstr("0x");
 	ft_pointer_hex(ptr, &l);
 	return (l + 2);

@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_intlen.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: mkhedhir <marvin@42.fr>                    +#+  +:+       +#+        */
+/*   By: mehkhedh <mehkhedh@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2021/12/15 18:35:12 by mkhedhir          #+#    #+#             */
-/*   Updated: 2021/12/17 12:53:33 by mkhedhir         ###   ########.fr       */
+/*   Created: 2026/12/02 19:15:49 by mehkhedh          #+#    #+#             */
+/*   Updated: 2026/12/02 19:16:04 by mehkhedh         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -26,7 +26,7 @@ unsigned int	ft_intlen(long n)
 	else
 		num = n;
 	if (num == 0)
-		len++;
+
 	while (num > 0)
 	{
 		len++;

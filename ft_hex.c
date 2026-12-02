@@ -3,15 +3,15 @@
 /*                                                        :::      ::::::::   */
 /*   ft_hex.c                                           :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: mkhedhir <marvin@42.fr>                    +#+  +:+       +#+        */
+/*   By: mehkhedh <mehkhedh@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2021/12/15 18:48:12 by mkhedhir          #+#    #+#             */
-/*   Updated: 2021/12/16 18:55:54 by mkhedhir         ###   ########.fr       */
+/*   Created: 2026/12/02 19:15:11 by mehkhedh          #+#    #+#             */
+/*   Updated: 2026/12/02 19:15:13 by mehkhedh         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "ft_printf.h"
-
+/*
 int	ft_neg_hex(unsigned int n, char *hex)
 {
 	int			length;
@@ -38,7 +38,7 @@ int	ft_neg_hex(unsigned int n, char *hex)
 	free (result);
 	return (l);
 }
-
+*/
 void	ft_checkx(char x, char **hex)
 {
 	if (x == 'x')
@@ -49,29 +49,26 @@ void	ft_checkx(char x, char **hex)
 
 void	ft_hex(unsigned int n, char x, int *l)
 {
-	int			length;
-	char		*result;
-	char		*hex;
+	int		length;
+	char	result[8];
+	char	*hex;
 
-	result = malloc(sizeof(char) * ft_intlen(n) + 1);
+	hex = NULL;
 	ft_checkx(x, &hex);
-	if (!result || !hex)
+	if (!hex)
 		return ;
-	length = 0;
-	if (n <= 0)
+	if (n == 0)
 	{
-		free(result);
-		*l = ft_neg_hex(n, hex);
+		*l = write(1, "0", 1);
 		return ;
 	}
+	length = 0;
 	while (n != 0)
 	{
-		result[length] = hex[(n % 16)];
+		result[length++] = hex[n % 16];
 		n /= 16;
-		length++;
 	}
 	*l = length;
 	while (--length >= 0)
 		write(1, &result[length], 1);
-	free(result);
 }
